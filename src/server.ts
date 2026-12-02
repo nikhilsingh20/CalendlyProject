@@ -7,4 +7,9 @@ import { PORT } from './config/env.js'
     console.log(`server is running on PORT ${PORT}`)
 })
  }
- startServer();
+ 
+ startServer().catch((error)=>{
+
+    console.error("SERVER failed to start",error)
+    process.exit(1);
+ });
