@@ -1,6 +1,6 @@
 import { NextFunction, Request, Response } from "express";
-import { ApiError } from "../utils/api-error";
-import { success } from "zod";
+import { ApiError } from "../utils/api-error.js";
+
 
 export function errorHandler(err: Error, res: Response, req: Request, next: NextFunction): void {
 
