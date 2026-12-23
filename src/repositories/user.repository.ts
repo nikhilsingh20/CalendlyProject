@@ -7,3 +7,14 @@ export async function  getAll(){
    
     return user;
 }
+
+
+export async function getById(id: string) {
+    const user = await prisma.user.findUnique({
+        where: {
+            id: Number(id)
+        }
+    });
+
+    return user;
+}

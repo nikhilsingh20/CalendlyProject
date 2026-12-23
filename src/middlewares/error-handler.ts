@@ -2,7 +2,7 @@ import { NextFunction, Request, Response } from "express";
 import { ApiError } from "../utils/api-error.js";
 
 
-export function errorHandler(err: Error, res: Response, req: Request, next: NextFunction): void {
+export function errorHandler(err: Error,req:Request,res:Response, next: NextFunction): void {
 
     if (err instanceof ApiError) {
         const body: Record<string, unknown> = {
